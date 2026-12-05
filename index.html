@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF Studio — PDF Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="master.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Topbar -->
+      <header class="topbar">
+        <a href="#" class="brand">
+          <span class="brand-mark">PDF</span>
+          <span class="brand-text">Studio</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#why-site" data-i18n="nav_why_site">لماذا الموقع؟</a>
+          <a href="#why-tools" data-i18n="nav_why_tools">لماذا الأدوات؟</a>
+          <a href="#workflow" data-i18n="nav_workflow">كيف يعمل؟</a>
+          <a href="#tools" data-i18n="nav_tools">الأدوات</a>
+          <a href="#download" data-i18n="nav_download">التحميل</a>
+        </nav>
+
+        <div class="controls">
+          <button
+            type="button"
+            class="ctrl-btn"
+            id="lang-toggle"
+            aria-label="Switch Language"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            class="ctrl-btn"
+            id="theme-toggle"
+            aria-label="Toggle Theme"
+          >
+            Light
+          </button>
+        </div>
+      </header>
+
+      <!-- Hero -->
+      <section class="hero">
+        <span class="badge" data-i18n="hero_badge"
+          >مشروع PDF مكتبي • ملف واحد مستقل</span
+        >
+        <h1 data-i18n="hero_title">PDF Studio</h1>
+        <p class="lead" data-i18n="hero_lead">
+          مشروع تطبيق سطح مكتب للتعامل مع ملفات PDF بشكل مباشر ومريح، مجمع في
+          ملف .exe واحد يضم الأدوات وبيانات اللغات داخله ليعمل فوراً دون
+          اشتراكات أو تعقيد.
+        </p>
+        <div class="hero-actions">
+          <!-- استبدل الرابط التالي برابط ملف PDF Studio.exe المباشر من GitHub Releases -->
+          <a
+            class="btn-primary"
+            href="https://github.com/USERNAME/REPO/releases/latest/download/PDF.Studio.exe"
+            download
+            data-i18n="hero_cta_download"
+          >
+            تحميل PDF Studio (.exe)
+          </a>
+          <a class="btn-secondary" href="#tools" data-i18n="hero_cta_tools">
+            استكشف الأدوات
+          </a>
+          <span class="hero-note" data-i18n="hero_note">
+            تقدم 0% ← 100% • حرية اختيار مكان الحفظ والاسم
+          </span>
+        </div>
+      </section>
+
+      <!-- Why Website -->
+      <section id="why-site" class="section">
+        <div class="section-head">
+          <h2 data-i18n="why_site_title">لماذا أنشأنا هذا الموقع؟</h2>
+          <p data-i18n="why_site_sub">
+            واجهة واضحة ومباشرة تشرح فكرة المشروع، تعرض أدواته، وتوفر تحميل
+            النسخة مجاناً.
+          </p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3 data-i18n="why_site_c1_t">شرح الفكرة قبل التحميل</h3>
+            <p data-i18n="why_site_c1_p">
+              يوضّح الموقع طبيعة المشروع والغرض من كل أداة حتى يعرف المستخدم ما
+              الذي سيحصل عليه قبل تنزيل البرنامج وتشغيله.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="why_site_c2_t">توزيع مجاني وبسيط</h3>
+            <p data-i18n="why_site_c2_p">
+              يجمع الموقع بين التعريف بالمشروع وربط التحميل المباشر لنسخة
+              الويندوز المستقلة عبر GitHub بدون خطوات معقدة.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Why These Tools -->
+      <section id="why-tools" class="section">
+        <div class="section-head">
+          <h2 data-i18n="why_tools_title">
+            لماذا اخترنا هذه الأدوات بالتحديد؟
+          </h2>
+          <p data-i18n="why_tools_sub">
+            التركيز على المهام الأكثر تكراراً ووضوحاً مع ملفات PDF دون حشو غير
+            ضروري.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3 data-i18n="why_tools_c1_t">الاحتياج العملي اليومي</h3>
+            <p data-i18n="why_tools_c1_p">
+              ضغط الحجم، تحويل الممسوح إلى PDF قابل للبحث، تقسيم الصفحات، دمج
+              الملفات، التحويل بين الصور وPDF، وتدوير الصفحات.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="why_tools_c2_t">واجهة هادئة بلا تشتيت</h3>
+            <p data-i18n="why_tools_c2_p">
+              كل أداة لها مكان واضح وخيارات محددة بعناية لتنفيذ المهمة بسرعة دون
+              قوائم مزدحمة.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="why_tools_c3_t">كل شيء مدمج في البيلد</h3>
+            <p data-i18n="why_tools_c3_p">
+              تضمين الأيقونة وملفات tessdata داخل البيلد يجعل تجربة المستخدم
+              النهائي جاهزة من أول تشغيل.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Workflow -->
+      <section id="workflow" class="section">
+        <div class="section-head">
+          <h2 data-i18n="workflow_title">
+            كيف تم تصميم تجربة العمل داخل البرنامج؟
+          </h2>
+          <p data-i18n="workflow_sub">
+            خطوات واضحة ومتسقة عبر جميع الأدوات لتوفير تحكم كامل ووضوح أثناء
+            التنفيذ.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="wf_1_t">تحديد الملفات والإعدادات</h3>
+            <p data-i18n="wf_1_p">
+              سحب الملفات أو اختيارها بسهولة وتحديد مستوى الضغط أو اللغة أو
+              الصفحات أو زاوية التدوير.
+            </p>
+          </article>
+          <article class="card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="wf_2_t">متابعة التقدم من 0% إلى 100%</h3>
+            <p data-i18n="wf_2_p">
+              شريط تقدم واضح يبدأ من 0% ويستمر حتى 100% ليعكس حالة المعالجة بدقة
+              حتى الانتهاء.
+            </p>
+          </article>
+          <article class="card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="wf_3_t">اختيار مكان الحفظ والاسم</h3>
+            <p data-i18n="wf_3_p">
+              إتاحة نافذة الحفظ للمستخدم لتسمية الملف الناتج ووضعه في المسار
+              الذي يفضله.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Interactive Tools -->
+      <section id="tools" class="section">
+        <div class="section-head">
+          <h2 data-i18n="tools_title">أدوات المشروع — اضغط على أي أداة</h2>
+          <p data-i18n="tools_sub">
+            اختر بطاقة أداة لعرض شرح مفصل لوظيفتها، متى نستخدمها، وأهم نقاطها.
+          </p>
+        </div>
+
+        <div class="grid-3" id="tools-grid"></div>
+
+        <div class="inspector" id="tool-inspector" aria-live="polite">
+          <div class="inspector-top">
+            <h3 id="inspector-title"></h3>
+            <span class="tool-tag" id="inspector-badge"></span>
+          </div>
+          <div class="inspector-grid">
+            <div class="detail-box">
+              <h4 id="lbl-what"></h4>
+              <p id="inspector-what"></p>
+            </div>
+            <div class="detail-box">
+              <h4 id="lbl-when"></h4>
+              <p id="inspector-when"></p>
+            </div>
+            <div class="detail-box">
+              <h4 id="lbl-points"></h4>
+              <ul id="inspector-points"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Download -->
+      <section id="download" class="download-card">
+        <div>
+          <h2 data-i18n="dl_title">تحميل نسخة البرنامج</h2>
+          <p data-i18n="dl_desc">
+            احصل على ملف PDF Studio.exe المستقل لنظام Windows وابدأ العمل فوراً
+            مع متابعة التقدم وحرية تحديد مسار الحفظ.
+          </p>
+        </div>
+        <!-- استبدل الرابط التالي برابط ملف PDF Studio.exe المباشر من GitHub Releases -->
+        <a
+          class="btn-primary"
+          href="https://github.com/USERNAME/REPO/releases/latest/download/PDF.Studio.exe"
+          download
+          data-i18n="dl_btn"
+        >
+          تحميل (.exe)
+        </a>
+      </section>
+
+      <footer class="footer" data-i18n="footer_text">
+        PDF Studio — PDF Desktop Project Showcase.
+      </footer>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
